@@ -1,0 +1,7 @@
+pandas>=2.0
+openpyxl>=3.1
+pdfplumber>=0.11
+anthropic>=0.40
+rapidfuzz>=3.0
+matplotlib>=3.8
+python-dotenv>=1.0

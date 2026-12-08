@@ -1,0 +1,13 @@
+# 비밀 값
+.env
+
+# 가상환경·캐시
+.venv/
+__pycache__/
+.DS_Store
+
+# 원자료·산출물은 실행하면 만들어진다 (data/raw/manifest.csv 에 출처·sha256)
+data/raw/*
+!data/raw/manifest.csv
+data/processed/
+outputs/
